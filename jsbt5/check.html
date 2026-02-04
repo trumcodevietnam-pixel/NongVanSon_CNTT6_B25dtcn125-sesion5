@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   let myArr = [1, 2, 3, 4, 5];
+      //   //   them vao cuoi
+      //   myArr.push(1, 2, 3, "Đây là giá trị cuối của mảng");
+      //   //   thêm vào đầu
+      //   myArr.unshift("Đây là giá trị đầu mảng", 4, 5, 6);
+      //   //   thêm vào vị trí bất kì
+      //   myArr.splice(4, 0, "đây là phần tử được chèn");
+      //   console.log(myArr);
+      //   // thao tác xoắ phần tử
+      //   // Xoá ở cuối
+      //   myArr.pop();
+      //   //  Xoá ở đầu
+      //   myArr.shift();
+      //   //   Xoá ở vị trí bất kì
+      //   myArr.splice(4, 2, "Phần tử mới", 2);
+      //   //   Thao tác cập nhật phần từ
+      //   myArr[1] = "Phần tử mới";
+      // CÁC PHƯƠNG THỨC KHI LÀM VIỆC VỚI MẢNG
+      let myArr = [11, 3, 9, 6, 7];
+      //   CHỈ SỐ CỦA PHẦN TỬ ĐẦU TIÊN THÔNG QUA GIÁ TRỊ-> in ra 2 nếu để là (9)
+      let firstPosition = myArr.indexOf(9);
+      //   CHỈ SỐ CỦA PHẦN TỬ CUỐI CÙNG THÔNG QUA GIÁ TRỊ-> in ra 2 nếu để là (9)
+      let lastPosition = myArr.indexOf(9);
+      //   Nối 2 mảng lại với nhau
+      myArr = myArr.concat([1, 2, 3]);
+    </script>
+  </body>
+</html>
